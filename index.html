@@ -4,21 +4,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Jay Gohil | Backend Focused Full Stack Engineer</title>
+  <title>Jay Gohil | Senior Full-Stack Engineer — Node.js, NestJS, Flutter & AI</title>
+  <meta name="description"
+    content="Jay Gohil — Senior Full-Stack Engineer with 5+ years of experience building scalable backend systems (Node.js, NestJS, Next.js, TypeScript), cross-platform Flutter apps, and AI/LLM solutions (RAG, AI Agents, ChromaDB)." />
+  <meta property="og:title" content="Jay Gohil | Senior Full-Stack Engineer" />
+  <meta property="og:description"
+    content="5+ years building Node.js, NestJS, Next.js, Flutter, and AI/LLM products across healthcare, enterprise SaaS, IoT, and mobile apps." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mrjaygohil.github.io/cv/" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Inter,Arial,sans-serif' font-weight='800' font-size='28'%3EJG%3C/text%3E%3C/svg%3E" />
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
-    rel="stylesheet">
+    rel="stylesheet" />
 
   <!-- Icons -->
   <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <!-- AOS -->
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
 
   <!-- Typed JS -->
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
@@ -26,65 +35,67 @@
   <style>
     :root {
       --bg: #050816;
-      --card: rgba(255, 255, 255, 0.05);
-      --border: rgba(255, 255, 255, 0.08);
-      --text: #ffffff;
+      --bg-elevated: rgba(15, 23, 42, 0.72);
+      --card: rgba(255, 255, 255, 0.045);
+      --card-hover: rgba(255, 255, 255, 0.07);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-hover: rgba(99, 102, 241, 0.42);
+      --text: #f8fafc;
+      --text-soft: #cbd5e1;
       --muted: #94a3b8;
       --primary: #6366f1;
       --secondary: #06b6d4;
+      --success: #22c55e;
+      --warning: #facc15;
     }
 
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
+    }
+
+    html {
       scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
 
     body {
-      font-family: "Inter", sans-serif;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--text);
       overflow-x: hidden;
       position: relative;
+      line-height: 1.6;
     }
 
-    body::before {
-      content: "";
-      position: fixed;
-      width: 700px;
-      height: 700px;
-      background: radial-gradient(circle,
-          rgba(99, 102, 241, 0.2),
-          transparent 70%);
-      top: -200px;
-      right: -200px;
-      z-index: -1;
-      animation: blob 12s infinite alternate;
-    }
-
+    body::before,
     body::after {
       content: "";
       position: fixed;
-      width: 700px;
-      height: 700px;
-      background: radial-gradient(circle,
-          rgba(6, 182, 212, 0.18),
-          transparent 70%);
-      bottom: -200px;
-      left: -200px;
+      width: 680px;
+      height: 680px;
       z-index: -1;
-      animation: blob 14s infinite alternate;
+      pointer-events: none;
+    }
+
+    body::before {
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.22), transparent 68%);
+      top: -220px;
+      right: -180px;
+      animation: blob 12s infinite alternate ease-in-out;
+    }
+
+    body::after {
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.18), transparent 68%);
+      bottom: -220px;
+      left: -180px;
+      animation: blob 15s infinite alternate ease-in-out;
     }
 
     @keyframes blob {
-      from {
-        transform: scale(1);
-      }
-
-      to {
-        transform: scale(1.2);
-      }
+      from { transform: scale(1) translate(0, 0); }
+      to { transform: scale(1.18) translate(20px, -15px); }
     }
 
     .grid-bg {
@@ -92,570 +103,960 @@
       inset: 0;
       background-image:
         linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg,
-          rgba(255, 255, 255, 0.03) 1px,
-          transparent 1px);
-      background-size: 40px 40px;
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 42px 42px;
       z-index: -2;
-      mask-image: radial-gradient(circle at center,
-          black 40%,
-          transparent 100%);
+      pointer-events: none;
+      mask-image: radial-gradient(circle at center, black 42%, transparent 100%);
     }
 
     .container {
       width: 90%;
-      max-width: 1250px;
-      margin: auto;
+      max-width: 1240px;
+      margin: 0 auto;
     }
 
+    /* NAV */
     nav {
       position: fixed;
       width: 100%;
       top: 0;
       z-index: 1000;
-      background: rgba(5, 8, 22, 0.7);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      background: rgba(5, 8, 22, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     }
 
     nav .container {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 20px 0;
+      padding: 18px 0;
     }
 
     .logo {
-      font-size: 26px;
+      font-size: 24px;
       font-weight: 900;
-      background: linear-gradient(to right,
-          var(--primary),
-          var(--secondary));
+      text-decoration: none;
+      letter-spacing: -0.5px;
+      background: linear-gradient(to right, var(--primary), var(--secondary));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .nav-links {
       display: flex;
-      gap: 35px;
+      align-items: center;
+      gap: 30px;
     }
 
     .nav-links a {
       text-decoration: none;
-      color: white;
-      font-size: 15px;
+      color: var(--text-soft);
+      font-size: 14px;
+      font-weight: 500;
       position: relative;
-      transition: 0.3s;
+      transition: color 0.25s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text);
     }
 
     .nav-links a::after {
       content: "";
       position: absolute;
       left: 0;
-      bottom: -8px;
+      bottom: -6px;
       width: 0;
       height: 2px;
-      background: var(--secondary);
-      transition: 0.3s;
+      background: linear-gradient(to right, var(--primary), var(--secondary));
+      transition: width 0.25s;
     }
 
-    .nav-links a:hover::after {
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
       width: 100%;
     }
 
-    section {
-      padding: 120px 0;
+    .menu-toggle {
+      display: none;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      font-size: 18px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
     }
 
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px 5% 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      background: rgba(5, 8, 22, 0.96);
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      color: var(--text-soft);
+      text-decoration: none;
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-weight: 500;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .mobile-menu a:hover {
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--text);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 96px 0;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      color: var(--secondary);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+      line-height: 1.1;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      max-width: 720px;
+      line-height: 1.75;
+      font-size: 16.5px;
+      margin-bottom: 48px;
+    }
+
+    .glass {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+    }
+
+    .glass:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-hover);
+      background: var(--card-hover);
+    }
+
+    /* HERO */
     .hero {
       min-height: 100vh;
       display: flex;
       align-items: center;
-      padding-top: 100px;
+      padding-top: 104px;
+      padding-bottom: 48px;
     }
 
     .hero-wrapper {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 70px;
+      gap: 64px;
       flex-wrap: wrap;
     }
 
     .hero-left {
-      flex: 1;
+      flex: 1.25;
       min-width: 320px;
     }
 
     .hero-right {
-      flex: 1;
+      flex: 0.85;
       display: flex;
       justify-content: center;
       position: relative;
-      min-width: 320px;
+      min-width: 300px;
     }
 
     .badge {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 12px 22px;
-      background: rgba(99, 102, 241, 0.12);
-      border: 1px solid rgba(99, 102, 241, 0.25);
+      padding: 10px 18px;
+      background: rgba(99, 102, 241, 0.14);
+      border: 1px solid rgba(99, 102, 241, 0.3);
       border-radius: 999px;
       color: #c7d2fe;
-      margin-bottom: 25px;
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+
+    .badge .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 10px var(--success);
     }
 
     .hero h1 {
-      font-size: 74px;
-      line-height: 1.05;
+      font-size: 62px;
+      line-height: 1.07;
       font-weight: 900;
-      margin-bottom: 25px;
+      letter-spacing: -1.8px;
+      margin-bottom: 20px;
     }
 
     .hero h1 span {
-      background: linear-gradient(to right,
-          var(--primary),
-          var(--secondary));
+      background: linear-gradient(to right, var(--primary), var(--secondary));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .typing {
-      font-size: 28px;
+      font-size: 24px;
       font-weight: 700;
       color: var(--secondary);
-      min-height: 40px;
-      margin-bottom: 25px;
+      min-height: 36px;
+      margin-bottom: 22px;
     }
 
     .hero p {
       color: var(--muted);
-      line-height: 1.9;
-      font-size: 18px;
-      max-width: 700px;
-      margin-bottom: 40px;
+      line-height: 1.8;
+      font-size: 17px;
+      max-width: 650px;
+      margin-bottom: 34px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 34px;
+      font-size: 14px;
+      color: var(--text-soft);
+    }
+
+    .hero-meta a,
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-soft);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .hero-meta a:hover {
+      color: var(--secondary);
     }
 
     .btn-group {
       display: flex;
       flex-wrap: wrap;
-      gap: 20px;
+      gap: 12px;
     }
 
     .btn {
-      padding: 16px 30px;
-      border-radius: 16px;
+      padding: 12px 20px;
+      border-radius: 13px;
       text-decoration: none;
       font-weight: 700;
-      transition: 0.3s;
+      font-size: 13.5px;
+      transition: transform 0.25s, background 0.25s, box-shadow 0.25s;
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
     }
 
     .btn-primary {
-      background: linear-gradient(135deg,
-          var(--primary),
-          var(--secondary));
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
       color: white;
-      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+      box-shadow: 0 10px 28px rgba(99, 102, 241, 0.32);
     }
 
     .btn-primary:hover {
-      transform: translateY(-5px);
+      transform: translateY(-3px);
+      box-shadow: 0 14px 34px rgba(99, 102, 241, 0.42);
     }
 
     .btn-outline {
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: white;
-      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
     }
 
     .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.09);
+      transform: translateY(-3px);
     }
 
+    /* PROFILE CARD */
     .profile-card {
-      width: 400px;
-      height: 500px;
-      border-radius: 40px;
+      width: 320px;
+      height: 375px;
+      border-radius: 34px;
       position: relative;
       overflow: hidden;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(15px);
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
-      animation: float 5s ease-in-out infinite;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.25), rgba(6, 182, 212, 0.2));
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: float 6s ease-in-out infinite;
     }
 
     .profile-card img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center top;
+    }
+
+    .profile-fallback {
+      font-size: 96px;
+      font-weight: 900;
+      letter-spacing: -4px;
+      color: white;
+      display: none;
     }
 
     .glow-ring {
       position: absolute;
-      width: 450px;
-      height: 450px;
+      width: 380px;
+      height: 380px;
       border-radius: 50%;
-      background: linear-gradient(135deg,
-          var(--primary),
-          var(--secondary));
-      filter: blur(120px);
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      filter: blur(110px);
       z-index: -1;
       opacity: 0.35;
     }
 
     @keyframes float {
-
-      0%,
-      100% {
-        transform: translateY(0px);
-      }
-
-      50% {
-        transform: translateY(-15px);
-      }
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
     }
 
     .floating-tech {
       position: absolute;
-      background: rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 14px 20px;
-      border-radius: 18px;
-      font-weight: 600;
-      animation: floatTech 4s infinite ease-in-out;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 10px 16px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      animation: floatTech 4.5s infinite ease-in-out;
     }
 
-    .floating-tech.one {
-      top: 40px;
-      left: -40px;
-    }
-
-    .floating-tech.two {
-      bottom: 40px;
-      right: -30px;
-    }
-
-    .floating-tech.three {
-      top: 50%;
-      right: -60px;
-    }
+    .floating-tech.one { top: 14px; left: -34px; }
+    .floating-tech.two { top: 104px; right: -38px; animation-delay: 0.7s; }
+    .floating-tech.three { bottom: 96px; left: -42px; animation-delay: 1.4s; }
+    .floating-tech.four { bottom: 18px; right: -32px; animation-delay: 2.1s; }
+    .floating-tech.five { bottom: -18px; left: 26px; animation-delay: 2.8s; }
 
     @keyframes floatTech {
-
-      0%,
-      100% {
-        transform: translateY(0px);
-      }
-
-      50% {
-        transform: translateY(-10px);
-      }
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
     }
 
-    .section-title {
-      font-size: 54px;
-      font-weight: 900;
-      margin-bottom: 20px;
+    /* TERMINAL */
+    .terminal {
+      padding: 34px 38px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 15px;
+      line-height: 2;
+      overflow-x: auto;
     }
 
-    .section-subtitle {
-      color: var(--muted);
-      max-width: 700px;
-      line-height: 1.8;
-      margin-bottom: 70px;
-    }
+    .terminal .green { color: var(--success); }
+    .terminal .blue { color: #38bdf8; }
+    .terminal .yellow { color: var(--warning); }
+    .terminal .muted { color: var(--muted); }
 
-    .glass {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 28px;
-      backdrop-filter: blur(15px);
-      transition: 0.4s;
-    }
-
-    .glass:hover {
-      transform: translateY(-10px);
-      border-color: rgba(99, 102, 241, 0.3);
-    }
-
-    .skills-grid,
-    .projects-grid,
+    /* STATS */
     .stats-grid {
       display: grid;
-      gap: 30px;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 24px;
     }
 
+    .stat-card {
+      text-align: center;
+      padding: 34px 24px;
+    }
+
+    .stat-card h2 {
+      font-size: 50px;
+      font-weight: 900;
+      background: linear-gradient(to right, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+      line-height: 1.1;
+    }
+
+    .stat-card p {
+      color: var(--text-soft);
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+
+    /* SKILLS */
     .skills-grid {
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
     }
 
     .skill-card {
-      padding: 35px;
+      padding: 30px;
     }
 
     .skill-card h3 {
-      margin-bottom: 25px;
-      font-size: 22px;
+      margin-bottom: 18px;
+      font-size: 19px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .skill-card h3 i {
       color: var(--secondary);
+      font-size: 18px;
     }
 
-    .skill-card ul {
-      list-style: none;
-      color: #cbd5e1;
-      line-height: 2.2;
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
     }
 
+    .skill-tag {
+      background: rgba(99, 102, 241, 0.12);
+      border: 1px solid rgba(99, 102, 241, 0.24);
+      color: #e0e7ff;
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* EXPERIENCE */
     .timeline {
       position: relative;
-      padding-left: 40px;
-      border-left: 2px solid rgba(255, 255, 255, 0.08);
+      padding-left: 36px;
+      border-left: 2px solid rgba(99, 102, 241, 0.28);
     }
 
     .timeline-item {
-      margin-bottom: 60px;
+      margin-bottom: 34px;
       position: relative;
+      padding: 28px 32px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
     }
 
     .timeline-item::before {
       content: "";
-      width: 18px;
-      height: 18px;
+      width: 14px;
+      height: 14px;
       border-radius: 50%;
-      background: var(--primary);
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
       position: absolute;
-      left: -50px;
-      top: 10px;
-      box-shadow: 0 0 25px var(--primary);
+      left: -44px;
+      top: 34px;
+      box-shadow: 0 0 18px rgba(99, 102, 241, 0.8);
     }
 
-    .timeline-item h3 {
-      font-size: 28px;
-      margin-bottom: 10px;
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
     }
 
-    .timeline-item span {
+    .role-header h3 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .role-company {
       color: var(--secondary);
-      font-size: 14px;
+      font-size: 14.5px;
+      font-weight: 600;
     }
 
-    .timeline-item p {
-      margin-top: 20px;
-      color: #cbd5e1;
-      line-height: 1.9;
+    .role-date {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-soft);
+      white-space: nowrap;
+    }
+
+    .timeline-item ul {
+      padding-left: 20px;
+      color: var(--text-soft);
+      font-size: 14.8px;
+      line-height: 1.75;
+    }
+
+    .timeline-item li {
+      margin-bottom: 6px;
+    }
+
+    /* PROJECTS */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+
+    .filter-btn {
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid var(--border);
+      color: var(--text-soft);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.22s;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-hover);
+      color: var(--text);
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-color: transparent;
+      color: white;
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
     }
 
     .projects-grid {
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 24px;
     }
 
     .project-card {
+      display: flex;
+      flex-direction: column;
       overflow: hidden;
     }
 
-    .project-image {
-      height: 220px;
-      background: linear-gradient(135deg,
-          rgba(99, 102, 241, 0.4),
-          rgba(6, 182, 212, 0.4));
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-banner {
+      height: 108px;
+      padding: 20px 24px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.26), rgba(6, 182, 212, 0.22));
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .project-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: rgba(5, 8, 22, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 70px;
+      font-size: 24px;
+    }
+
+    .project-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: #e0e7ff;
+      background: rgba(5, 8, 22, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 5px 11px;
+      border-radius: 999px;
     }
 
     .project-content {
-      padding: 30px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
     }
 
     .project-content h3 {
-      margin-bottom: 15px;
-      font-size: 28px;
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 4px;
+      letter-spacing: -0.3px;
+    }
+
+    .project-role {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: 12px;
     }
 
     .project-content p {
-      color: #cbd5e1;
-      line-height: 1.8;
-      margin-bottom: 25px;
+      color: var(--text-soft);
+      font-size: 14px;
+      line-height: 1.65;
+      margin-bottom: 18px;
+      flex: 1;
     }
 
     .tech-stack {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 7px;
+      margin-bottom: 20px;
     }
 
     .tech-stack span {
-      background: rgba(99, 102, 241, 0.15);
+      background: rgba(99, 102, 241, 0.13);
       color: #c7d2fe;
-      padding: 10px 16px;
-      border-radius: 999px;
-      font-size: 13px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
     }
 
-    .terminal {
-      padding: 40px;
-      font-family: monospace;
-      font-size: 16px;
-      line-height: 2;
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
     }
 
-    .terminal .green {
-      color: #22c55e;
+    .proj-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: all 0.2s;
     }
 
-    .terminal .blue {
-      color: #38bdf8;
+    .proj-link:hover {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-color: transparent;
+      transform: translateY(-2px);
     }
 
-    .terminal .yellow {
-      color: #facc15;
-    }
-
-    .stats-grid {
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    }
-
-    .stat-card {
-      text-align: center;
-      padding: 40px 30px;
-    }
-
-    .stat-card h2 {
-      font-size: 60px;
-      background: linear-gradient(to right,
-          var(--primary),
-          var(--secondary));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 10px;
-    }
-
-    .stat-card p {
-      color: #cbd5e1;
-    }
-
-    footer {
-      padding: 60px 0;
-      text-align: center;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    .proj-link.status-tag {
       color: var(--muted);
+      background: rgba(255, 255, 255, 0.03);
+      border-style: dashed;
+      cursor: default;
+    }
+
+    .proj-link.status-tag:hover {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: rgba(255, 255, 255, 0.12);
+      transform: none;
+    }
+
+    .more-projects {
+      margin-top: 32px;
+      padding: 24px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .more-projects strong {
+      font-size: 13.5px;
+      color: var(--text-soft);
+      margin-right: 6px;
+    }
+
+    .more-pill {
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-soft);
+    }
+
+    /* EDUCATION / LANGUAGES */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+
+    .edu-card {
+      padding: 30px;
+    }
+
+    .edu-card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .edu-card h3 i {
+      color: var(--secondary);
+    }
+
+    .edu-card p {
+      color: var(--text-soft);
+      font-size: 14.5px;
+      line-height: 1.7;
+    }
+
+    .edu-meta {
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-top: 6px;
+    }
+
+    .grade-pill {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      color: #86efac;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    /* CONTACT */
+    .contact-card {
+      padding: 48px 36px;
+      text-align: center;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin: 28px 0;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.25s;
+    }
+
+    a.contact-item:hover {
+      border-color: var(--border-hover);
+      background: rgba(99, 102, 241, 0.14);
+      transform: translateY(-2px);
     }
 
     .socials {
-      margin-top: 25px;
+      margin-top: 24px;
       display: flex;
       justify-content: center;
-      gap: 18px;
+      gap: 14px;
     }
 
     .socials a {
-      width: 55px;
-      height: 55px;
+      width: 50px;
+      height: 50px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
       color: white;
-      font-size: 20px;
+      font-size: 19px;
       text-decoration: none;
-      transition: 0.3s;
+      transition: all 0.25s;
     }
 
     .socials a:hover {
-      transform: translateY(-6px);
-      background: linear-gradient(135deg,
-          var(--primary),
-          var(--secondary));
+      transform: translateY(-4px);
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-color: transparent;
     }
 
-    @media(max-width: 992px) {
-
-      .hero h1 {
-        font-size: 54px;
-      }
-
-      .hero-wrapper {
-        flex-direction: column-reverse;
-        text-align: center;
-      }
-
-      .hero-left {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-      }
-
-      .floating-tech {
-        display: none;
-      }
-
-      .nav-links {
-        display: none;
-      }
+    footer {
+      padding: 40px 0;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--muted);
+      font-size: 14px;
     }
 
-    @media(max-width: 600px) {
-      .hero h1 {
-        font-size: 42px;
-      }
+    /* RESPONSIVE */
+    @media (max-width: 992px) {
+      .hero h1 { font-size: 46px; }
+      .hero-wrapper { flex-direction: column-reverse; text-align: center; gap: 40px; }
+      .hero-left { display: flex; flex-direction: column; align-items: center; }
+      .hero-meta, .btn-group { justify-content: center; }
+      .floating-tech { display: none; }
+      .nav-links { display: none; }
+      .menu-toggle { display: flex; }
+      .profile-card { width: 260px; height: 260px; }
+    }
 
-      .section-title {
-        font-size: 40px;
-      }
+    @media (max-width: 600px) {
+      section { padding: 72px 0; }
+      .hero { padding-top: 105px; }
+      .hero h1 { font-size: 36px; letter-spacing: -1px; }
+      .typing { font-size: 20px; }
+      .section-title { font-size: 34px; }
+      .timeline { padding-left: 24px; }
+      .timeline-item { padding: 22px; }
+      .timeline-item::before { left: -32px; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .contact-card { padding: 34px 20px; }
+    }
 
-      .profile-card {
-        width: 320px;
-        height: 420px;
+    /* PRINT / PDF EXPORT */
+    @media print {
+      nav, .grid-bg, .glow-ring, .floating-tech, .filter-bar, .btn-group, .socials, .mobile-menu {
+        display: none !important;
       }
+      body, .glass {
+        background: #ffffff !important;
+        color: #111827 !important;
+        box-shadow: none !important;
+        border-color: #e5e7eb !important;
+      }
+      body::before, body::after { display: none !important; }
+      section { padding: 24px 0 !important; }
+      .hero { min-height: auto !important; padding-top: 10px !important; }
+      .hero h1 span, .logo, .stat-card h2 {
+        -webkit-text-fill-color: #1e3a8a !important;
+        background: none !important;
+        color: #1e3a8a !important;
+      }
+      p, li, .section-subtitle, .edu-meta, .role-company, .project-role, .skill-tag, .tech-stack span, .proj-link, .contact-item {
+        color: #374151 !important;
+        background: transparent !important;
+        border-color: #d1d5db !important;
+      }
+      .project-banner { background: #f3f4f6 !important; height: auto !important; }
+      .profile-card { width: 120px !important; height: 120px !important; animation: none !important; }
+      .project-card, .timeline-item, .skill-card, .edu-card { break-inside: avoid; }
     }
   </style>
 </head>
 
 <body>
-
   <div class="grid-bg"></div>
 
   <!-- NAVBAR -->
   <nav>
     <div class="container">
-      <div class="logo">Jay Gohil</div>
-
-      <div class="nav-links">
+      <a href="#" class="logo">Jay Gohil</a>
+      <div class="nav-links" id="navLinks">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
     </div>
   </nav>
 
   <!-- HERO -->
   <section class="hero">
-
     <div class="container">
-
       <div class="hero-wrapper">
-
         <div class="hero-left" data-aos="fade-right">
-
           <div class="badge">
-            <i class="fa-solid fa-circle-check"></i>
-            Backend Focused Full Stack Engineer
+            <span class="dot"></span>
+            Senior Full-Stack Engineer • Open to Opportunities
           </div>
 
           <h1>
-            Crafting scalable
-            <span>backend systems</span>
-            & modern digital experiences.
+            Building scalable
+            <span>backend systems,</span>
+            Flutter apps & AI products.
           </h1>
 
           <div class="typing">
@@ -663,454 +1064,794 @@
           </div>
 
           <p>
-            Full Stack Engineer with 4.5+ years of experience specializing in
-            Node.js, NestJS, Microservices, Redis, AWS integrations,
-            WebSockets, and production-grade Flutter application development.
+            Full-Stack Engineer with 5+ years of experience crafting Node.js, NestJS,
+            Next.js, TypeScript, and cross-platform Flutter applications. Hands-on with
+            LLMs, RAG pipelines, AI agents, vector databases, real-time WebSockets,
+            IoT/MQTT, and cloud deployments across healthcare, enterprise SaaS, and mobile ecosystems.
           </p>
 
+          <div class="hero-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Ahmedabad, India</span>
+            <a href="mailto:mrj19981998@gmail.com"><i class="fa-solid fa-envelope"></i> mrj19981998@gmail.com</a>
+            <a href="tel:+919099477144"><i class="fa-solid fa-phone"></i> +91 9099477144</a>
+          </div>
+
           <div class="btn-group">
-
-            <a href="#" class="btn btn-primary">
+            <button type="button" onclick="downloadResumeDocx()" class="btn btn-primary">
               <i class="fa-solid fa-download"></i>
-              Download Resume
-            </a>
-
+              Download Resume (.docx)
+            </button>
             <a href="#projects" class="btn btn-outline">
-              <i class="fa-solid fa-code"></i>
-              Explore Projects
+              <i class="fa-solid fa-layer-group"></i>
+              Explore Portfolio
             </a>
-
+            <button type="button" onclick="window.print()" class="btn btn-outline">
+              <i class="fa-solid fa-file-pdf"></i>
+              Save as PDF
+            </button>
+            <a href="https://www.linkedin.com/in/jay-gohil-a998a8179/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fab fa-linkedin"></i>
+              LinkedIn
+            </a>
+            <a href="https://github.com/mrjaygohil" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fab fa-github"></i>
+              GitHub
+            </a>
           </div>
-
         </div>
 
-        <!-- PROFILE -->
         <div class="hero-right" data-aos="fade-left">
-
           <div class="glow-ring"></div>
-
           <div class="profile-card">
-
-            <!-- ADD YOUR IMAGE -->
-            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop"
-              alt="Profile">
-
+            <img src="./profile.jpg"
+              alt="Jay Gohil"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="profile-fallback">JG</div>
           </div>
-
-          <div class="floating-tech one">
-            Node.js + NestJS
-          </div>
-
-          <div class="floating-tech two">
-            Flutter Expert
-          </div>
-
-          <div class="floating-tech three">
-            AWS + Redis
-          </div>
-
+          <div class="floating-tech one"><i class="fa-solid fa-server" style="color:#38bdf8"></i> Node.js & NestJS</div>
+          <div class="floating-tech two"><i class="fa-solid fa-robot" style="color:#a78bfa"></i> AI Agents & RAG</div>
+          <div class="floating-tech three"><i class="fa-solid fa-code" style="color:#34d399"></i> Next.js & TypeScript</div>
+          <div class="floating-tech four"><i class="fa-solid fa-database" style="color:#f59e0b"></i> LLMs & Vector DBs</div>
+          <div class="floating-tech five"><i class="fa-solid fa-mobile-screen-button" style="color:#22d3ee"></i> Flutter (iOS / Android)</div>
         </div>
-
       </div>
-
     </div>
+  </section>
 
+  <!-- STATS -->
+  <section style="padding-top: 20px; padding-bottom: 40px;">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="glass stat-card" data-aos="fade-up">
+          <h2>5+</h2>
+          <p>Years Experience</p>
+        </div>
+        <div class="glass stat-card" data-aos="fade-up" data-aos-delay="80">
+          <h2>15+</h2>
+          <p>Delivered Products</p>
+        </div>
+        <div class="glass stat-card" data-aos="fade-up" data-aos-delay="160">
+          <h2>10+</h2>
+          <p>Live Web & Store Apps</p>
+        </div>
+        <div class="glass stat-card" data-aos="fade-up" data-aos-delay="240">
+          <h2>100K+</h2>
+          <p>Users Reached</p>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- ABOUT -->
   <section id="about">
-
     <div class="container">
-
-      <h2 class="section-title" data-aos="fade-up">
-        About Me
-      </h2>
-
+      <span class="section-eyebrow" data-aos="fade-up">Profile</span>
+      <h2 class="section-title" data-aos="fade-up">About Me</h2>
       <p class="section-subtitle" data-aos="fade-up">
-        Backend-focused Full Stack Engineer building scalable systems,
-        production-grade APIs, real-time architectures, and premium mobile
-        experiences for enterprise and startup ecosystems.
+        Experienced in owning end-to-end delivery — from solution architecture and scalable
+        API development through mobile/web engineering, AI integration, and production deployment
+        across healthcare, education, IoT, social networking, and e-commerce.
       </p>
 
       <div class="glass terminal" data-aos="zoom-in">
-
-        <div>
-          <span class="blue">$</span> npm run engineer-profile
-        </div>
-
-        <div class="green">
-          ✔ Backend Architecture
-        </div>
-
-        <div class="green">
-          ✔ Microservices Systems
-        </div>
-
-        <div class="green">
-          ✔ Real-time Applications
-        </div>
-
-        <div class="green">
-          ✔ AI Integrations
-        </div>
-
-        <div class="green">
-          ✔ Enterprise Flutter Apps
-        </div>
-
-        <div class="yellow">
-          → Passionate about scalable engineering & clean architecture.
-        </div>
-
+        <div><span class="blue">$</span> npx jay-gohil --profile</div>
+        <div class="green">✔ Backend Architecture — Node.js, NestJS, Microservices, REST, WebSockets</div>
+        <div class="green">✔ AI & LLM Systems — OpenAI, Vercel AI SDK, RAG, Multi-Agent Workflows, ChromaDB</div>
+        <div class="green">✔ Web & Mobile — Next.js, TypeScript, Flutter (iOS & Android), GetX, BLoC, Provider</div>
+        <div class="green">✔ Data & Cloud — PostgreSQL, SQL Server, MongoDB, Redis, AWS (Cognito, S3, MQTT), Firebase</div>
+        <div class="green">✔ Monetization & Scale — Stripe, In-App Purchases, CI/CD, Video SDKs, Deep Linking</div>
+        <div class="yellow">→ Focused on maintainable code, real business impact & production reliability.</div>
       </div>
-
     </div>
-
   </section>
 
   <!-- SKILLS -->
   <section id="skills">
-
     <div class="container">
-
-      <h2 class="section-title" data-aos="fade-up">
-        Technical Expertise
-      </h2>
+      <span class="section-eyebrow" data-aos="fade-up">Stack</span>
+      <h2 class="section-title" data-aos="fade-up">Core Technical Skills</h2>
+      <p class="section-subtitle" data-aos="fade-up">
+        Technologies and platforms I use in production to design, build, integrate, and scale software.
+      </p>
 
       <div class="skills-grid">
-
         <div class="glass skill-card" data-aos="fade-up">
-          <h3>Backend Engineering</h3>
+          <h3><i class="fa-solid fa-server"></i> Backend Engineering</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">NestJS</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">WebSockets</span>
+            <span class="skill-tag">Microservices</span>
+            <span class="skill-tag">Event-Driven Architecture</span>
+            <span class="skill-tag">Real-Time Streaming</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">Queue Processing</span>
+          </div>
+        </div>
 
-          <ul>
-            <li>Node.js</li>
-            <li>NestJS</li>
-            <li>Microservices</li>
-            <li>REST APIs</li>
-            <li>WebSockets</li>
-            <li>Redis Queue</li>
-          </ul>
+        <div class="glass skill-card" data-aos="fade-up" data-aos-delay="60">
+          <h3><i class="fa-solid fa-wand-magic-sparkles"></i> AI & Automation</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">OpenAI Integration</span>
+            <span class="skill-tag">Vercel AI SDK</span>
+            <span class="skill-tag">Agentic Workflows</span>
+            <span class="skill-tag">RAG Systems</span>
+            <span class="skill-tag">AI Agents</span>
+            <span class="skill-tag">Multi-Agent Systems</span>
+            <span class="skill-tag">LLM Orchestration</span>
+            <span class="skill-tag">Semantic Search</span>
+            <span class="skill-tag">ChromaDB</span>
+            <span class="skill-tag">Conversational AI</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">AI Code Agents & Skills</span>
+            <span class="skill-tag">Talking Avatars (D-ID, SitePal)</span>
+          </div>
+        </div>
+
+        <div class="glass skill-card" data-aos="fade-up" data-aos-delay="120">
+          <h3><i class="fa-solid fa-mobile-screen-button"></i> Frontend & Mobile</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">Flutter (Android & iOS)</span>
+            <span class="skill-tag">Dart</span>
+            <span class="skill-tag">GetX</span>
+            <span class="skill-tag">BLoC</span>
+            <span class="skill-tag">Provider</span>
+            <span class="skill-tag">Responsive UI</span>
+            <span class="skill-tag">Native Integrations</span>
+          </div>
         </div>
 
         <div class="glass skill-card" data-aos="fade-up">
-          <h3>Database & Cloud</h3>
-
-          <ul>
-            <li>PostgreSQL</li>
-            <li>MongoDB</li>
-            <li>AWS Services</li>
-            <li>Firebase</li>
-            <li>Docker Basics</li>
-            <li>Scalable Systems</li>
-          </ul>
+          <h3><i class="fa-solid fa-database"></i> Databases & ORMs</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">SQL Server</span>
+            <span class="skill-tag">Cloud Firestore</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">TypeORM</span>
+            <span class="skill-tag">Prisma ORM</span>
+          </div>
         </div>
 
-        <div class="glass skill-card" data-aos="fade-up">
-          <h3>Mobile Engineering</h3>
-
-          <ul>
-            <li>Flutter</li>
-            <li>Dart</li>
-            <li>GetX / Bloc</li>
-            <li>Clean Architecture</li>
-            <li>Animations</li>
-            <li>Native Integrations</li>
-          </ul>
+        <div class="glass skill-card" data-aos="fade-up" data-aos-delay="60">
+          <h3><i class="fa-solid fa-cloud"></i> Cloud & DevOps</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">AWS Cognito / S3 / Scheduler</span>
+            <span class="skill-tag">AWS MQTT</span>
+            <span class="skill-tag">Firebase</span>
+            <span class="skill-tag">CI/CD Pipelines</span>
+            <span class="skill-tag">Cloud Deployment & Scaling</span>
+          </div>
         </div>
 
-        <div class="glass skill-card" data-aos="fade-up">
-          <h3>Integrations</h3>
-
-          <ul>
-            <li>Stripe Payments</li>
-            <li>AI Systems</li>
-            <li>IoT Streaming</li>
-            <li>Push Notifications</li>
-            <li>Video SDKs</li>
-            <li>Deep Linking</li>
-          </ul>
+        <div class="glass skill-card" data-aos="fade-up" data-aos-delay="120">
+          <h3><i class="fa-solid fa-plug"></i> Integrations & Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Stripe</span>
+            <span class="skill-tag">In-App Purchases</span>
+            <span class="skill-tag">Deep Linking</span>
+            <span class="skill-tag">Video Call SDKs</span>
+            <span class="skill-tag">IoT Streaming</span>
+            <span class="skill-tag">Nx Monorepo</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Jira</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">PostHog</span>
+            <span class="skill-tag">Microsoft Clarity</span>
+          </div>
         </div>
-
       </div>
-
     </div>
-
   </section>
 
   <!-- EXPERIENCE -->
   <section id="experience">
-
     <div class="container">
-
-      <h2 class="section-title" data-aos="fade-up">
-        Experience
-      </h2>
+      <span class="section-eyebrow" data-aos="fade-up">Career</span>
+      <h2 class="section-title" data-aos="fade-up">Experience</h2>
+      <p class="section-subtitle" data-aos="fade-up">
+        5+ years delivering enterprise platforms, real-time systems, AI assistants, and consumer mobile apps.
+      </p>
 
       <div class="timeline">
-
-        <div class="timeline-item" data-aos="fade-right">
-
-          <h3>Sigma Solve Pvt. Ltd.</h3>
-
-          <span>
-            Senior Full Stack Developer • 2023 - Present
-          </span>
-
-          <p>
-            Building scalable backend systems using Node.js & NestJS while
-            developing production-grade Flutter applications. Worked on
-            AI-powered systems, real-time architectures, Stripe payments,
-            AWS integrations, and enterprise mobile applications.
-          </p>
-
+        <div class="glass timeline-item" data-aos="fade-up">
+          <div class="role-header">
+            <div>
+              <h3>Senior Developer (Full Stack)</h3>
+              <div class="role-company">Sigma Solve Inc • Ahmedabad, Gujarat, India</div>
+            </div>
+            <span class="role-date">Apr 2023 – Present</span>
+          </div>
+          <ul>
+            <li>Designed and implemented scalable backend services and REST APIs using Node.js and NestJS.</li>
+            <li>Built AI-powered systems using LLMs, vector databases, conversational agents, and intelligent workflows.</li>
+            <li>Developed microservice-based architectures for enterprise applications and real-time communication using WebSockets and event-driven patterns.</li>
+            <li>Designed payment and subscription workflows using Stripe.</li>
+            <li>Owned end-to-end delivery across solution design, development, integration, and production deployment.</li>
+            <li>Collaborated with stakeholders and clients to translate business requirements into maintainable technical solutions.</li>
+            <li>Delivered products across healthcare, AI, education, and enterprise domains.</li>
+          </ul>
         </div>
 
-        <div class="timeline-item" data-aos="fade-right">
-
-          <h3>Codefencers Pvt. Ltd.</h3>
-
-          <span>
-            Senior Developer • 2022 - 2023
-          </span>
-
-          <p>
-            Led Flutter application development and transitioned deeply into
-            backend engineering using Node.js while mentoring developers and
-            managing scalable mobile ecosystems.
-          </p>
-
+        <div class="glass timeline-item" data-aos="fade-up">
+          <div class="role-header">
+            <div>
+              <h3>Software Engineer</h3>
+              <div class="role-company">CodeFencers (P) Ltd. • Ahmedabad, Gujarat, India</div>
+            </div>
+            <span class="role-date">Jan 2022 – Mar 2023</span>
+          </div>
+          <ul>
+            <li>Developed backend APIs and business logic using Node.js.</li>
+            <li>Built production Flutter applications using scalable application architecture.</li>
+            <li>Integrated payment systems, push notifications, and authentication services.</li>
+            <li>Mentored junior developers and contributed to engineering best practices.</li>
+            <li>Participated in project planning, architecture decisions, and client communication.</li>
+          </ul>
         </div>
 
-        <div class="timeline-item" data-aos="fade-right">
-
-          <h3>Formics.io</h3>
-
-          <span>
-            Software Developer • 2021
-          </span>
-
-          <p>
-            Worked on mobile UI engineering, Firebase integrations,
-            REST APIs, and production deployment workflows.
-          </p>
-
+        <div class="glass timeline-item" data-aos="fade-up">
+          <div class="role-header">
+            <div>
+              <h3>Software Developer</h3>
+              <div class="role-company">Formics.io • Rajkot, Gujarat, India</div>
+            </div>
+            <span class="role-date">Jan 2021 – Jan 2022</span>
+          </div>
+          <ul>
+            <li>Developed cross-platform mobile applications using Flutter.</li>
+            <li>Integrated REST APIs and Firebase services.</li>
+            <li>Improved application performance, stability, and user experience.</li>
+            <li>Participated in quality assurance, deployment, and maintenance activities.</li>
+          </ul>
         </div>
-
       </div>
-
     </div>
-
   </section>
 
   <!-- PROJECTS -->
   <section id="projects">
-
     <div class="container">
+      <span class="section-eyebrow" data-aos="fade-up">Portfolio</span>
+      <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+      <p class="section-subtitle" data-aos="fade-up">
+        Live web platforms, published Google Play & App Store apps, and enterprise engineering systems I have built.
+      </p>
 
-      <h2 class="section-title" data-aos="fade-up">
-        Featured Projects
-      </h2>
-
-      <div class="projects-grid">
-
-        <div class="glass project-card" data-aos="zoom-in">
-
-          <div class="project-image">
-            🤖
-          </div>
-
-          <div class="project-content">
-
-            <h3>Kitchen Cloud</h3>
-
-            <p>
-              AI-powered recipe assistant using multi-agent architecture,
-              ChromaDB, and Vercel AI SDK with NestJS backend services.
-            </p>
-
-            <div class="tech-stack">
-              <span>Flutter</span>
-              <span>NestJS</span>
-              <span>AI</span>
-              <span>ChromaDB</span>
-            </div>
-
-          </div>
-
-        </div>
-
-        <div class="glass project-card" data-aos="zoom-in">
-
-          <div class="project-image">
-            🏥
-          </div>
-
-          <div class="project-content">
-
-            <h3>Guerra Med</h3>
-
-            <p>
-              Real-time healthcare monitoring platform with IoT streaming,
-              AWS integration, fall detection, and microservices architecture.
-            </p>
-
-            <div class="tech-stack">
-              <span>NestJS</span>
-              <span>AWS</span>
-              <span>IoT</span>
-              <span>WebSockets</span>
-            </div>
-
-          </div>
-
-        </div>
-
-        <div class="glass project-card" data-aos="zoom-in">
-
-          <div class="project-image">
-            🚀
-          </div>
-
-          <div class="project-content">
-
-            <h3>AspireVue</h3>
-
-            <p>
-              Enterprise e-learning platform with Stripe payments,
-              notifications, scalable APIs, and deep linking architecture.
-            </p>
-
-            <div class="tech-stack">
-              <span>Flutter</span>
-              <span>Node.js</span>
-              <span>Stripe</span>
-              <span>Firebase</span>
-            </div>
-
-          </div>
-
-        </div>
-
+      <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all" type="button">All (15)</button>
+        <button class="filter-btn" data-filter="ai" type="button">AI & LLM</button>
+        <button class="filter-btn" data-filter="healthcare" type="button">Healthcare & Wellness</button>
+        <button class="filter-btn" data-filter="enterprise" type="button">Enterprise & SaaS</button>
+        <button class="filter-btn" data-filter="mobile" type="button">Mobile Apps</button>
       </div>
 
-    </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- 1. Kitchen Cloud -->
+        <article class="glass project-card" data-category="ai mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🍳</div>
+            <span class="project-badge">AI & Mobile</span>
+          </div>
+          <div class="project-content">
+            <h3>Kitchen Cloud</h3>
+            <div class="project-role">Full Stack Engineer • AI Recipe Intelligence</div>
+            <p>AI-powered culinary assistant generating recipes from available pantry ingredients with a multi-agent chat system, vector search via ChromaDB, and Vercel AI SDK.</p>
+            <div class="tech-stack">
+              <span>Node.js</span><span>NestJS</span><span>Flutter</span><span>ChromaDB</span><span>OpenAI</span><span>Vercel AI SDK</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://kitchencloud.ai/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=ai.kitchencloud.mobile" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Android</a>
+            </div>
+          </div>
+        </article>
 
+        <!-- 2. AspireVue -->
+        <article class="glass project-card" data-category="enterprise mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🚀</div>
+            <span class="project-badge">Enterprise SaaS</span>
+          </div>
+          <div class="project-content">
+            <h3>AspireVue</h3>
+            <div class="project-role">Full Stack Engineer • Talent & Leadership Platform</div>
+            <p>Cross-platform talent management app supporting onboarding, performance tracking, coaching, learning programs, deep linking, Stripe subscriptions, and in-app purchases.</p>
+            <div class="tech-stack">
+              <span>Node.js</span><span>NestJS</span><span>Flutter</span><span>Firebase</span><span>Stripe</span><span>IAP</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://www.aspirevue.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.mobile.aspirevue&hl=en_SG" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Android</a>
+              <a class="proj-link" href="https://apps.apple.com/in/app/aspirevue/id6449181762" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> iOS</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. XoPro -->
+        <article class="glass project-card" data-category="ai mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">💬</div>
+            <span class="project-badge">Social & AI</span>
+          </div>
+          <div class="project-content">
+            <h3>XoPro</h3>
+            <div class="project-role">Full Stack Engineer • Social & Matchmaking</div>
+            <p>Social and professional networking platform with AI-powered matchmaking, real-time chat, video chat rooms, custom camera, community engagement, and user verification.</p>
+            <div class="tech-stack">
+              <span>Node.js</span><span>NestJS</span><span>Flutter</span><span>PostgreSQL</span><span>Video SDK</span><span>WebSockets</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="http://xopro.us/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.app.xopro&hl=en_IN" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Android</a>
+              <a class="proj-link" href="https://apps.apple.com/us/app/xoproo/id6471000266" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> iOS</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Mysalia / Salia Healthcare -->
+        <article class="glass project-card" data-category="healthcare mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🩺</div>
+            <span class="project-badge">Healthcare</span>
+          </div>
+          <div class="project-content">
+            <h3>Mysalia (Salia Healthcare)</h3>
+            <div class="project-role">Full Stack / Mobile Engineer • Digital Health</div>
+            <p>Published cross-platform healthcare application and web experience connecting patients with Salia Healthcare's clinical care services on Android and iOS.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>iOS</span><span>Android</span><span>Healthcare</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://saliahealthcare.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.saliahealthcare.mysalia&hl=en_IN" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Android</a>
+              <a class="proj-link" href="https://apps.apple.com/us/app/mysalia/id6751259881" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> iOS</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. AI Fit Coaches -->
+        <article class="glass project-card" data-category="ai healthcare mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🏋️</div>
+            <span class="project-badge">AI & Wellness</span>
+          </div>
+          <div class="project-content">
+            <h3>AI Fit Coaches</h3>
+            <div class="project-role">Full Stack / Mobile Engineer • AI Fitness</div>
+            <p>AI-powered fitness and coaching platform shipped across web, Google Play, and App Store delivering personalized guidance and mobile workout experiences.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>AI Integration</span><span>iOS</span><span>Android</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://www.aifitcoaches.com" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.aifitcoaches.app" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Android</a>
+              <a class="proj-link" href="https://apps.apple.com/us/app/aifitcoaches/id6738719544" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> iOS</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Reputation Sensei -->
+        <article class="glass project-card" data-category="enterprise mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">⭐</div>
+            <span class="project-badge">SaaS & Mobile</span>
+          </div>
+          <div class="project-content">
+            <h3>Reputation Sensei</h3>
+            <div class="project-role">Mobile / Full Stack Engineer • Sensei Says Testimonial</div>
+            <p>Testimonial capture and customer reputation management product published across web, Android, and iOS to streamline brand reviews and social proof.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>iOS</span><span>Android</span><span>REST APIs</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://senseisaystestimonial.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.app.reputation_sensei&hl=en_IN" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Android</a>
+              <a class="proj-link" href="https://apps.apple.com/us/app/sensei-says-testimonial/id6502906976" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> iOS</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Stretch Zone -->
+        <article class="glass project-card" data-category="healthcare mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🧘</div>
+            <span class="project-badge">Wellness App</span>
+          </div>
+          <div class="project-content">
+            <h3>Stretch Zone</h3>
+            <div class="project-role">Mobile Engineer • Wellness & Booking</div>
+            <p>Consumer wellness mobile application on Google Play and App Store supporting member journeys and studio engagement for Stretch Zone.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>iOS</span><span>Android</span><span>Wellness</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://www.stretchzone.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.stretchzone&hl=en_IN" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Android</a>
+              <a class="proj-link" href="https://apps.apple.com/us/app/stretch-zone/id6744023975" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> iOS</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. EagleSaver -->
+        <article class="glass project-card" data-category="enterprise mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🦅</div>
+            <span class="project-badge">E-Commerce</span>
+          </div>
+          <div class="project-content">
+            <h3>EagleSaver</h3>
+            <div class="project-role">Mobile Engineer • Marketplace App</div>
+            <p>Production mobile marketplace app on Android and iOS paired with the EagleSaver web platform for fast selling and customer workflows.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>E-Commerce</span><span>iOS</span><span>Android</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://www.eaglesaver.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.eaglesaver&hl=en_IN" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Android</a>
+              <a class="proj-link" href="https://apps.apple.com/in/app/eaglesaver-com/id1446734042" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> iOS</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. City Sightseeing Philadelphia -->
+        <article class="glass project-card" data-category="mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🗺️</div>
+            <span class="project-badge">Travel & Tourism</span>
+          </div>
+          <div class="project-content">
+            <h3>City Sightseeing Philadelphia</h3>
+            <div class="project-role">Mobile Engineer • iOS Application</div>
+            <p>Official City Sightseeing Philadelphia mobile guide published on the Apple App Store for visitors exploring city tours and attractions.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>iOS</span><span>Tourism</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://apps.apple.com/us/app/city-sightseeing-philadelphia/id1638327481" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10. Snappy Share -->
+        <article class="glass project-card" data-category="mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">📸</div>
+            <span class="project-badge">Media Sharing</span>
+          </div>
+          <div class="project-content">
+            <h3>Snappy Share (Photos By Snappy)</h3>
+            <div class="project-role">Mobile Engineer • Photo Sharing App</div>
+            <p>Event photo-sharing mobile app available on iOS enabling guests and photographers to access and share captured moments smoothly.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>iOS</span><span>Media</span>
+            </div>
+            <div class="project-links">
+              <a class="proj-link" href="https://snappyshare-app.appstor.io/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Web</a>
+              <a class="proj-link" href="https://apps.apple.com/us/app/download/id6446179824" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11. SPM2 -->
+        <article class="glass project-card" data-category="enterprise" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">⚙️</div>
+            <span class="project-badge">Enterprise Web</span>
+          </div>
+          <div class="project-content">
+            <h3>SPM2 – Spare Parts Management</h3>
+            <div class="project-role">Full Stack Developer • Legacy Modernization</div>
+            <p>Modernized a 20-year-old legacy Visual Basic system into a scalable Nx monorepo microservices platform with Next.js web UI, NestJS APIs, SQL Server, and TypeORM.</p>
+            <div class="tech-stack">
+              <span>Next.js</span><span>NestJS</span><span>TypeScript</span><span>Nx Monorepo</span><span>SQL Server</span><span>TypeORM</span>
+            </div>
+            <div class="project-links">
+              <span class="proj-link status-tag"><i class="fa-solid fa-lock"></i> Private Enterprise Platform</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12. Guerra Med -->
+        <article class="glass project-card" data-category="healthcare enterprise" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🏥</div>
+            <span class="project-badge">Healthcare IoT</span>
+          </div>
+          <div class="project-content">
+            <h3>Guerra Med</h3>
+            <div class="project-role">Full Stack Engineer • Hospital Monitoring</div>
+            <p>Real-time hospital monitoring platform providing live camera feeds, patient monitoring, emergency alerts, and fall detection using AWS MQTT, Cognito, Scheduler, and S3.</p>
+            <div class="tech-stack">
+              <span>NestJS</span><span>Flutter</span><span>AWS</span><span>AWS MQTT</span><span>IoT</span><span>WebSockets</span>
+            </div>
+            <div class="project-links">
+              <span class="proj-link status-tag"><i class="fa-solid fa-lock"></i> Private Hospital System</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13. HealU -->
+        <article class="glass project-card" data-category="healthcare mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">💚</div>
+            <span class="project-badge">Multi-App Ecosystem</span>
+          </div>
+          <div class="project-content">
+            <h3>HealU</h3>
+            <div class="project-role">Full Stack Engineer • Healthcare Aggregation</div>
+            <p>Multi-app ecosystem (Customer, Business, Restaurant & Appointment apps) connecting users with doctors, diagnostics, mental wellness, fitness, and nutrition specialists.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>Node.js</span><span>NestJS</span><span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <span class="proj-link status-tag"><i class="fa-solid fa-cubes"></i> 4-App Ecosystem</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 14. Purchase App -->
+        <article class="glass project-card" data-category="enterprise mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">📦</div>
+            <span class="project-badge">Procurement</span>
+          </div>
+          <div class="project-content">
+            <h3>Purchase App</h3>
+            <div class="project-role">Full Stack Engineer • Order Management</div>
+            <p>Enterprise procurement ecosystem with Admin, Vendor, and Customer Flutter apps, multi-level approval workflows, inventory, catalogs, RBAC, and reporting.</p>
+            <div class="tech-stack">
+              <span>Node.js</span><span>PostgreSQL</span><span>Flutter</span><span>RBAC</span>
+            </div>
+            <div class="project-links">
+              <span class="proj-link status-tag"><i class="fa-solid fa-cubes"></i> 3-App Ecosystem</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 15. QB Health -->
+        <article class="glass project-card" data-category="ai healthcare mobile" data-aos="fade-up">
+          <div class="project-banner">
+            <div class="project-icon">🤖</div>
+            <span class="project-badge">AI Avatar</span>
+          </div>
+          <div class="project-content">
+            <h3>QB Health (Frendo)</h3>
+            <div class="project-role">Full Stack Developer • AI Talking Health Assistant</div>
+            <p>Cross-platform healthcare app featuring real-time AI talking avatars powered by D-ID and SitePal integrations with Node.js and NestJS backend workflows.</p>
+            <div class="tech-stack">
+              <span>Flutter</span><span>Node.js</span><span>NestJS</span><span>D-ID</span><span>SitePal</span>
+            </div>
+            <div class="project-links">
+              <span class="proj-link status-tag"><i class="fa-solid fa-microphone-lines"></i> Conversational AI App</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="glass more-projects" data-aos="fade-up">
+        <strong>Additional Delivered Apps:</strong>
+        <span class="more-pill">ThinkX App</span>
+        <span class="more-pill">Teapost Advertise App</span>
+        <span class="more-pill">MediQ</span>
+        <span class="more-pill">Ritter Routing & RVP Routing</span>
+      </div>
+    </div>
   </section>
 
-  <!-- STATS -->
-  <section>
-
+  <!-- EDUCATION & LANGUAGES -->
+  <section id="education">
     <div class="container">
-
-      <div class="stats-grid">
-
-        <div class="glass stat-card" data-aos="fade-up">
-          <h2>4.5+</h2>
-          <p>Years Experience</p>
+      <span class="section-eyebrow" data-aos="fade-up">Background</span>
+      <h2 class="section-title" data-aos="fade-up">Education & Languages</h2>
+      <div class="edu-grid">
+        <div class="glass edu-card" data-aos="fade-up">
+          <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+          <p><strong>Master of Computer Applications (MCA)</strong></p>
+          <p>Information Technology</p>
+          <div class="edu-meta">Saurashtra University, Rajkot • Jul 2019 – Jul 2020</div>
+          <span class="grade-pill">First Distinction</span>
         </div>
 
-        <div class="glass stat-card" data-aos="fade-up">
-          <h2>10+</h2>
-          <p>Production Apps</p>
+        <div class="glass edu-card" data-aos="fade-up" data-aos-delay="80">
+          <h3><i class="fa-solid fa-language"></i> Languages</h3>
+          <div class="skill-tags" style="margin-top: 12px;">
+            <span class="skill-tag">English — Professional</span>
+            <span class="skill-tag">Hindi — Professional</span>
+            <span class="skill-tag">Gujarati — Professional</span>
+          </div>
+          <p class="edu-meta" style="margin-top: 18px;">
+            Experienced working directly with global clients, stakeholders, and cross-functional teams.
+          </p>
         </div>
 
-        <div class="glass stat-card" data-aos="fade-up">
-          <h2>5+</h2>
-          <p>Enterprise Systems</p>
+        <div class="glass edu-card" data-aos="fade-up" data-aos-delay="160">
+          <h3><i class="fa-solid fa-bolt"></i> Core Strengths</h3>
+          <div class="skill-tags" style="margin-top: 12px;">
+            <span class="skill-tag">Communication</span>
+            <span class="skill-tag">Self-Motivated</span>
+            <span class="skill-tag">Quick Learner</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Production-Focused</span>
+          </div>
         </div>
-
-        <div class="glass stat-card" data-aos="fade-up">
-          <h2>100K+</h2>
-          <p>Users Reached</p>
-        </div>
-
       </div>
-
     </div>
-
   </section>
 
   <!-- CONTACT -->
   <section id="contact">
-
     <div class="container">
+      <span class="section-eyebrow" data-aos="fade-up">Get in touch</span>
+      <h2 class="section-title" data-aos="fade-up">Let's Build Something Great</h2>
 
-      <h2 class="section-title" data-aos="fade-up">
-        Let's Build Something Great
-      </h2>
-
-      <div class="glass"
-        style="padding:50px;text-align:center;"
-        data-aos="zoom-in">
-
-        <p style="color:#cbd5e1;margin-bottom:25px;font-size:18px;">
-          Open for Backend Engineering, Full Stack, and Enterprise Development opportunities.
+      <div class="glass contact-card" data-aos="zoom-in">
+        <p style="color: var(--text-soft); max-width: 620px; margin: 0 auto; font-size: 16.5px;">
+          Open for Senior Full-Stack, Backend Engineering (Node.js / NestJS), AI/LLM, and Flutter opportunities.
         </p>
 
-        <h3 style="margin-bottom:15px;">
-          📧 mrj19981998@gmail.com
-        </h3>
-
-        <h3 style="margin-bottom:15px;">
-          📱 +91 9099477144
-        </h3>
-
-        <h3>
-          📍 Ahmedabad, India
-        </h3>
-
-        <div class="socials">
-
-          <a href="#">
-            <i class="fab fa-github"></i>
+        <div class="contact-links">
+          <a class="contact-item" href="mailto:mrj19981998@gmail.com">
+            <i class="fa-solid fa-envelope" style="color: var(--secondary)"></i>
+            mrj19981998@gmail.com
           </a>
-
-          <a href="#">
-            <i class="fab fa-linkedin"></i>
+          <a class="contact-item" href="tel:+919099477144">
+            <i class="fa-solid fa-phone" style="color: var(--secondary)"></i>
+            +91 9099477144
           </a>
-
-          <a href="#">
-            <i class="fab fa-twitter"></i>
-          </a>
-
+          <span class="contact-item">
+            <i class="fa-solid fa-location-dot" style="color: var(--secondary)"></i>
+            Ahmedabad, India
+          </span>
         </div>
 
+        <div class="socials">
+          <a href="https://github.com/mrjaygohil" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/jay-gohil-a998a8179/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:mrj19981998@gmail.com" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
       </div>
-
     </div>
-
   </section>
 
-  <!-- FOOTER -->
   <footer>
-
-    © 2026 Jay Gohil • Backend Focused Full Stack Engineer
-
+    <div class="container">
+      © 2026 Jay Gohil • Senior Full-Stack Engineer (Node.js, NestJS, Next.js, Flutter & AI)
+    </div>
   </footer>
 
   <!-- AOS -->
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
   <script>
-    AOS.init({
-      duration: 1200,
-      once: true
-    });
+    AOS.init({ duration: 750, once: true, offset: 60 });
 
     new Typed("#typed", {
       strings: [
-        "Node.js Engineer",
-        "NestJS Specialist",
-        "Microservices Developer",
-        "Flutter Expert",
-        "Backend Architect"
+        "Node.js & NestJS Engineer",
+        "Agentic AI & LLM Builder",
+        "AI Agents & RAG Specialist",
+        "Next.js & TypeScript Developer",
+        "Flutter (iOS & Android) Expert",
+        "Microservices & Cloud Architect"
       ],
-      typeSpeed: 60,
-      backSpeed: 40,
+      typeSpeed: 50,
+      backSpeed: 30,
+      backDelay: 1600,
       loop: true
     });
-  </script>
 
+    // Mobile menu toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+    menuToggle.addEventListener("click", () => {
+      const open = mobileMenu.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.innerHTML = open
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+    mobileMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+
+    // Project category filtering
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        projectCards.forEach((card) => {
+          const cats = (card.dataset.category || "").split(" ");
+          const match = filter === "all" || cats.includes(filter);
+          card.classList.toggle("hidden", !match);
+        });
+      });
+    });
+
+    // Download exact .docx resume (works locally and on GitHub Pages without external dependencies)
+    const RESUME_DOCX_BASE64 = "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";
+
+    function downloadResumeDocx() {
+      const binary = atob(RESUME_DOCX_BASE64);
+      const bytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      const blob = new Blob([bytes], {
+        type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Jay_Gohil_Resume.docx";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll("section[id]");
+    const navAnchors = document.querySelectorAll("#navLinks a");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (window.scrollY < 200) {
+          navAnchors.forEach((a) => a.classList.remove("active"));
+          return;
+        }
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navAnchors.forEach((a) => {
+              a.classList.toggle("active", a.getAttribute("href") === `#${entry.target.id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: "-40% 0px -55% 0px" }
+    );
+    window.addEventListener("scroll", () => {
+      if (window.scrollY < 200) {
+        navAnchors.forEach((a) => a.classList.remove("active"));
+      }
+    }, { passive: true });
+    sections.forEach((sec) => observer.observe(sec));
+  </script>
 </body>
 
 </html>
